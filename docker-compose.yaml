@@ -1,0 +1,61 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    ports: [ "5432:5432" ]
+    healthcheck:
+      test: [ "CMD", "pg_isready", "-U", "airflow" ]
+      interval: 5s
+      retries: 5
+
+  airflow-webserver:
+    build: .
+    command: webserver
+    ports: [ "8080:8080" ]
+    env_file:
+      - .env
+    environment: &airflow_env
+      PYTHONPATH: /opt/airflow
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'true'
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+      AIRFLOW_UID: 50000
+      AIRFLOW__WEBSERVER__SECRET_KEY: "this_is_a_very_secret_key_123"
+      DBT_PROFILES_DIR: /opt/airflow/dbt
+      DBT_PROJECT_DIR: /opt/airflow/dbt
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./etls:/opt/airflow/etls
+      - ./config:/opt/airflow/config
+      - ./hn_transform:/opt/airflow/hn_transform
+      - ./dbt:/opt/airflow/dbt
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  airflow-scheduler:
+    build: .
+    command: scheduler
+    environment: *airflow_env
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./etls:/opt/airflow/etls
+      - ./config:/opt/airflow/config
+      - ./dbt:/opt/airflow/dbt
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  airflow-init:
+    build: .
+    command: version
+    environment:
+      <<: *airflow_env
+      _AIRFLOW_DB_UPGRADE: 'true'
+      _AIRFLOW_WWW_USER_CREATE: 'true'
+      _AIRFLOW_WWW_USER_USERNAME: airflow
+      _AIRFLOW_WWW_USER_PASSWORD: airflow

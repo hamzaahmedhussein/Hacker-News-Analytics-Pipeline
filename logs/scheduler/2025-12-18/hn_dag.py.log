@@ -1,0 +1,361 @@
+[2025-12-18T21:32:19.035+0000] {processor.py:186} INFO - Started process (PID=164) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:32:19.036+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:32:19.038+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:19.038+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:32:20.516+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:32:20.914+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.913+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:hacker_news_dockerized_pipeline
+[2025-12-18T21:32:20.926+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.926+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:hacker_news_dockerized_pipeline
+[2025-12-18T21:32:20.932+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.932+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:hacker_news_dockerized_pipeline
+[2025-12-18T21:32:20.941+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.941+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:hacker_news_dockerized_pipeline
+[2025-12-18T21:32:20.949+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.948+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:hacker_news_dockerized_pipeline
+[2025-12-18T21:32:20.956+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.956+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:hacker_news_dockerized_pipeline
+[2025-12-18T21:32:20.963+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.963+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:hacker_news_dockerized_pipeline
+[2025-12-18T21:32:20.963+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.963+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:32:20.978+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.977+0000] {dag.py:3262} INFO - Creating ORM DAG for hacker_news_dockerized_pipeline
+[2025-12-18T21:32:20.992+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:20.992+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:32:21.007+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 1.977 seconds
+[2025-12-18T21:32:51.182+0000] {processor.py:186} INFO - Started process (PID=170) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:32:51.186+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:32:51.188+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:51.187+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:32:51.651+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:32:51.688+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:51.688+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:32:51.715+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:32:51.715+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:32:51.734+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.559 seconds
+[2025-12-18T21:33:22.010+0000] {processor.py:186} INFO - Started process (PID=176) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:33:22.014+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:33:22.020+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:33:22.019+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:33:22.374+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:33:22.404+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:33:22.403+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:33:22.428+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:33:22.427+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:33:22.447+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.451 seconds
+[2025-12-18T21:33:52.690+0000] {processor.py:186} INFO - Started process (PID=182) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:33:52.694+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:33:52.699+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:33:52.698+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:33:53.045+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:33:53.073+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:33:53.072+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:33:53.102+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:33:53.102+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:33:53.119+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.442 seconds
+[2025-12-18T21:34:23.386+0000] {processor.py:186} INFO - Started process (PID=188) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:34:23.390+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:34:23.394+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:34:23.394+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:34:23.744+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:34:23.773+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:34:23.773+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:34:23.797+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:34:23.797+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:34:23.817+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.446 seconds
+[2025-12-18T21:34:54.117+0000] {processor.py:186} INFO - Started process (PID=194) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:34:54.121+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:34:54.125+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:34:54.124+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:34:54.473+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:34:54.502+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:34:54.502+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:34:54.528+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:34:54.527+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:34:54.548+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.451 seconds
+[2025-12-18T21:35:24.757+0000] {processor.py:186} INFO - Started process (PID=200) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:35:24.761+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:35:24.764+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:35:24.763+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:35:25.138+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:35:25.168+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:35:25.168+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:35:25.195+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:35:25.195+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:35:25.213+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.462 seconds
+[2025-12-18T21:35:55.397+0000] {processor.py:186} INFO - Started process (PID=206) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:35:55.400+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:35:55.402+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:35:55.402+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:35:55.766+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:35:55.803+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:35:55.802+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:35:55.831+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:35:55.831+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:35:55.852+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.461 seconds
+[2025-12-18T21:36:26.097+0000] {processor.py:186} INFO - Started process (PID=212) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:36:26.101+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:36:26.104+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:36:26.104+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:36:26.448+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:36:26.477+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:36:26.476+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:36:26.501+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:36:26.501+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:36:26.519+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.436 seconds
+[2025-12-18T21:36:56.761+0000] {processor.py:186} INFO - Started process (PID=218) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:36:56.765+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:36:56.766+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:36:56.766+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:36:57.113+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:36:57.142+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:36:57.141+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:36:57.166+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:36:57.165+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:36:57.185+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.429 seconds
+[2025-12-18T21:37:27.454+0000] {processor.py:186} INFO - Started process (PID=224) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:37:27.455+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:37:27.457+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:37:27.457+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:37:27.799+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:37:27.827+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:37:27.827+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:37:27.851+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:37:27.851+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:37:27.871+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.422 seconds
+[2025-12-18T21:37:58.128+0000] {processor.py:186} INFO - Started process (PID=230) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:37:58.132+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:37:58.134+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:37:58.134+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:37:58.482+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:37:58.512+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:37:58.512+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:37:58.538+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:37:58.538+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-17 00:00:00+00:00, run_after=2025-12-18 00:00:00+00:00
+[2025-12-18T21:37:58.554+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.436 seconds
+[2025-12-18T21:38:28.829+0000] {processor.py:186} INFO - Started process (PID=246) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:38:28.831+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:38:28.836+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:38:28.836+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:38:29.210+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:38:29.244+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:38:29.243+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:38:29.273+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:38:29.273+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:38:29.291+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.476 seconds
+[2025-12-18T21:38:59.547+0000] {processor.py:186} INFO - Started process (PID=252) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:38:59.552+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:38:59.557+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:38:59.556+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:38:59.915+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:38:59.946+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:38:59.946+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:38:59.972+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:38:59.972+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:38:59.992+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.459 seconds
+[2025-12-18T21:39:30.277+0000] {processor.py:186} INFO - Started process (PID=258) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:39:30.281+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:39:30.287+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:39:30.286+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:39:30.654+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:39:30.683+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:39:30.683+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:39:30.709+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:39:30.709+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:39:30.729+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.466 seconds
+[2025-12-18T21:40:01.004+0000] {processor.py:186} INFO - Started process (PID=266) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:40:01.008+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:40:01.013+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:40:01.012+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:40:01.364+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:40:01.394+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:40:01.393+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:40:01.419+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:40:01.418+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:40:01.437+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.448 seconds
+[2025-12-18T21:40:31.698+0000] {processor.py:186} INFO - Started process (PID=272) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:40:31.699+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:40:31.702+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:40:31.701+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:40:32.066+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:40:32.097+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:40:32.096+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:40:32.123+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:40:32.122+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:40:32.143+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.457 seconds
+[2025-12-18T21:41:02.414+0000] {processor.py:186} INFO - Started process (PID=278) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:41:02.416+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:41:02.420+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:41:02.420+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:41:02.766+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:41:02.796+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:41:02.795+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:41:02.823+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:41:02.822+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:41:02.846+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.446 seconds
+[2025-12-18T21:41:33.103+0000] {processor.py:186} INFO - Started process (PID=284) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:41:33.103+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:41:33.106+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:41:33.105+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:41:33.449+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:41:33.478+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:41:33.478+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:41:33.504+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:41:33.504+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:41:33.523+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.426 seconds
+[2025-12-18T21:42:03.762+0000] {processor.py:186} INFO - Started process (PID=290) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:42:03.765+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:42:03.768+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:42:03.767+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:42:04.125+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:42:04.156+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:42:04.156+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:42:04.182+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:42:04.182+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:42:04.201+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.445 seconds
+[2025-12-18T21:42:34.402+0000] {processor.py:186} INFO - Started process (PID=296) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:42:34.406+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:42:34.408+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:42:34.408+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:42:34.788+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:42:34.820+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:42:34.820+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:42:34.847+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:42:34.847+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:42:34.868+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.471 seconds
+[2025-12-18T21:43:05.141+0000] {processor.py:186} INFO - Started process (PID=302) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:43:05.145+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:43:05.150+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:43:05.149+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:43:05.508+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:43:05.537+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:43:05.537+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:43:05.563+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:43:05.563+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:43:05.584+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.458 seconds
+[2025-12-18T21:43:35.847+0000] {processor.py:186} INFO - Started process (PID=308) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:43:35.848+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:43:35.851+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:43:35.850+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:43:36.209+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:43:36.238+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:43:36.238+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:43:36.264+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:43:36.264+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:43:36.289+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.452 seconds
+[2025-12-18T21:44:06.503+0000] {processor.py:186} INFO - Started process (PID=314) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:44:06.507+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:44:06.511+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:44:06.510+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:44:06.870+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:44:06.900+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:44:06.899+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:44:06.927+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:44:06.927+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:44:06.945+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.456 seconds
+[2025-12-18T21:44:37.194+0000] {processor.py:186} INFO - Started process (PID=320) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:44:37.198+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:44:37.200+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:44:37.199+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:44:37.553+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:44:37.583+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:44:37.582+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:44:37.609+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:44:37.609+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:44:37.626+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.437 seconds
+[2025-12-18T21:45:07.868+0000] {processor.py:186} INFO - Started process (PID=326) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:45:07.871+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:45:07.874+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:45:07.874+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:45:08.244+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:45:08.276+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:45:08.276+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:45:08.305+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:45:08.305+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:45:08.328+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.468 seconds
+[2025-12-18T21:45:38.487+0000] {processor.py:186} INFO - Started process (PID=332) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:45:38.490+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:45:38.492+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:45:38.492+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:45:38.862+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:45:38.893+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:45:38.892+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:45:38.919+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:45:38.919+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:45:38.939+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.458 seconds
+[2025-12-18T21:46:09.214+0000] {processor.py:186} INFO - Started process (PID=338) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:46:09.218+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:46:09.220+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:46:09.220+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:46:09.565+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:46:09.593+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:46:09.593+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:46:09.618+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:46:09.617+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:46:09.637+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.433 seconds
+[2025-12-18T21:46:39.843+0000] {processor.py:186} INFO - Started process (PID=344) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:46:39.846+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:46:39.848+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:46:39.848+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:46:40.201+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:46:40.236+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:46:40.235+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:46:40.263+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:46:40.263+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:46:40.283+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.445 seconds
+[2025-12-18T21:47:10.510+0000] {processor.py:186} INFO - Started process (PID=350) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:47:10.562+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:47:10.568+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:47:10.567+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:47:10.934+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:47:10.963+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:47:10.963+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:47:10.988+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:47:10.988+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:47:11.004+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.499 seconds
+[2025-12-18T21:47:41.220+0000] {processor.py:186} INFO - Started process (PID=356) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:47:41.223+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:47:41.226+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:47:41.225+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:47:41.582+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:47:41.614+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:47:41.613+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:47:41.639+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:47:41.639+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:47:41.660+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.446 seconds
+[2025-12-18T21:48:11.866+0000] {processor.py:186} INFO - Started process (PID=362) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:48:11.870+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:48:11.872+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:48:11.872+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:48:12.220+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:48:12.249+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:48:12.249+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:48:12.273+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:48:12.273+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:48:12.293+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.440 seconds
+[2025-12-18T21:48:42.579+0000] {processor.py:186} INFO - Started process (PID=368) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:48:42.581+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:48:42.585+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:48:42.585+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:48:42.949+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:48:42.978+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:48:42.977+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:48:43.002+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:48:43.002+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:48:43.021+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.456 seconds
+[2025-12-18T21:49:13.296+0000] {processor.py:186} INFO - Started process (PID=374) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:49:13.300+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:49:13.305+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:49:13.305+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:49:13.660+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:49:13.693+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:49:13.692+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:49:13.719+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:49:13.718+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:49:13.741+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.459 seconds
+[2025-12-18T21:49:43.990+0000] {processor.py:186} INFO - Started process (PID=380) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:49:43.993+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:49:43.996+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:49:43.995+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:49:44.369+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:49:44.398+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:49:44.397+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:49:44.424+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:49:44.424+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:49:44.440+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.456 seconds
+[2025-12-18T21:50:14.715+0000] {processor.py:186} INFO - Started process (PID=386) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:50:14.719+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:50:14.725+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:50:14.724+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:50:15.078+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:50:15.108+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:50:15.108+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:50:15.136+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:50:15.135+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:50:15.156+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.455 seconds
+[2025-12-18T21:50:45.431+0000] {processor.py:186} INFO - Started process (PID=392) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:50:45.435+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:50:45.437+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:50:45.437+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:50:45.782+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:50:45.814+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:50:45.814+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:50:45.840+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:50:45.839+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:50:45.856+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.431 seconds
+[2025-12-18T21:51:16.129+0000] {processor.py:186} INFO - Started process (PID=398) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:51:16.133+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:51:16.139+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:51:16.138+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:51:16.510+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:51:16.542+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:51:16.542+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:51:16.568+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:51:16.567+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:51:16.584+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.470 seconds
+[2025-12-18T21:51:46.853+0000] {processor.py:186} INFO - Started process (PID=404) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:51:46.857+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:51:46.862+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:51:46.861+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:51:47.217+0000] {processor.py:925} INFO - DAG(s) 'hacker_news_dockerized_pipeline' retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:51:47.247+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:51:47.246+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-18T21:51:47.271+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:51:47.271+0000] {dag.py:4180} INFO - Setting next_dagrun for hacker_news_dockerized_pipeline to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-18T21:51:47.288+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.449 seconds
+[2025-12-18T21:52:17.552+0000] {processor.py:186} INFO - Started process (PID=410) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:52:17.557+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:52:17.560+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:52:17.560+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:52:17.905+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:52:17.903+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/hn_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/hn_dag.py", line 10, in <module>
+    from etls.extract import pipeline_runner
+  File "/opt/airflow/etls/extract.py", line 6, in <module>
+    from etls.aws_helper import upload_to_s3
+ModuleNotFoundError: No module named 'etls.aws_helper'
+[2025-12-18T21:52:17.905+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:52:17.930+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.394 seconds
+[2025-12-18T21:52:48.171+0000] {processor.py:186} INFO - Started process (PID=416) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:52:48.175+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:52:48.178+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:52:48.178+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:52:48.527+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:52:48.526+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/hn_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/hn_dag.py", line 10, in <module>
+    from etls.extract import pipeline_runner
+  File "/opt/airflow/etls/extract.py", line 6, in <module>
+    from etls.aws_helper import upload_to_s3
+ModuleNotFoundError: No module named 'etls.aws_helper'
+[2025-12-18T21:52:48.528+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:52:48.553+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.392 seconds
+[2025-12-18T21:53:08.321+0000] {processor.py:186} INFO - Started process (PID=422) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:08.324+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:53:08.326+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:53:08.326+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:08.666+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:53:08.665+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/hn_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/hn_dag.py", line 7, in <module>
+    from etls.extract import pipeline_runner
+  File "/opt/airflow/etls/extract.py", line 6, in <module>
+    from etls.aws_helper import upload_to_s3
+ModuleNotFoundError: No module named 'etls.aws_helper'
+[2025-12-18T21:53:08.667+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:08.692+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.377 seconds
+[2025-12-18T21:53:30.510+0000] {processor.py:186} INFO - Started process (PID=428) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:30.512+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:53:30.516+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:53:30.515+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:30.858+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:53:30.856+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/hn_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/hn_dag.py", line 7, in <module>
+    from etls.extract import pipeline_runner
+  File "/opt/airflow/etls/extract.py", line 6, in <module>
+    from etls.aws_helper import upload_to_s3
+ModuleNotFoundError: No module named 'etls.aws_helper'
+[2025-12-18T21:53:30.859+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:30.883+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.387 seconds
+[2025-12-18T21:53:31.898+0000] {processor.py:186} INFO - Started process (PID=434) to work on /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:31.901+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/hn_dag.py for tasks to queue
+[2025-12-18T21:53:31.905+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:53:31.904+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:32.267+0000] {logging_mixin.py:190} INFO - [2025-12-18T21:53:32.265+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/hn_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/hn_dag.py", line 7, in <module>
+    from etls.extract import pipeline_runner
+  File "/opt/airflow/etls/extract.py", line 6, in <module>
+    from etls.aws_helper import upload_to_s3
+ModuleNotFoundError: No module named 'etls.aws_helper'
+[2025-12-18T21:53:32.268+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/hn_dag.py
+[2025-12-18T21:53:32.292+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/hn_dag.py took 0.403 seconds

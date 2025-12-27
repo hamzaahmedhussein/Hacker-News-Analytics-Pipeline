@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw_hn
+    schema: hn_db
+    description: "Raw Hacker News data from S3"
+    tables:
+      - name: stories
+        description: "Top stories from Hacker News"
+      - name: comments
+        description: "Comments from Hacker News stories"
+      - name: users
+        description: "User profiles and karma"

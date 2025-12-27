@@ -1,0 +1,25 @@
+-- Story analytics with engagement metrics
+{{ config(materialized='table') }}
+
+WITH story_comments AS (
+    SELECT
+        story_id,
+        COUNT(*) AS comment_count
+    FROM {{ ref('stg_comments') }}
+    GROUP BY story_id
+)
+
+SELECT
+    s.story_id,
+    s.title,
+    s.score,
+    s.author,
+    s.posted_at,
+    s.posted_date,
+    u.karma AS author_karma,
+    u.user_tier AS author_tier,
+    COALESCE(c.comment_count, 0) AS comment_count,
+    s.score + COALESCE(c.comment_count, 0) * 2 AS engagement_score
+FROM {{ ref('stg_stories') }} s
+LEFT JOIN story_comments c ON s.story_id = c.story_id
+LEFT JOIN {{ ref('stg_users') }} u ON s.author = u.username
